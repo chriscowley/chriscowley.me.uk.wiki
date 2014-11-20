@@ -1,0 +1,1 @@
+I decided I did not feel like installing Nagios in my lab.
