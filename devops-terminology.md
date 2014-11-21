@@ -20,7 +20,7 @@ Working back, provisioning should deploy the most basic system that can hook up 
 
 The key thing here is that it should link in with the next step (configuration management). It is essentially that it hands the new system over to CM with no input from the SysAdmin. As a Puppet user this means that you should come out at the end with the Puppet agent installed and configured.
 
-I tend towards [Razor](https://github.com/puppetlabs/razor-server) which is truly excellent. There are other good options such as Cobbler - basically anything that can perform an OS install, add an agent and inject a config file. In many environments, a simple PXE server with a bunch of kickstart files may well be more than sufficient.
+I tend towards [Razor](https://github.com/puppetlabs/razor-server) which is truly excellent. There are other good options such as [Cobbler](http://www.cobblerd.org/), but basically anything that can perform an OS install, add an agent and inject a config file is great. In many environments, a simple PXE server with a bunch of kickstart files may well be more than sufficient.
 
 Orchestration is the first stage that provides an automated way of launching your provisioning system. It also prepares the Configuration Management. In my ver Puppet-centric world this means it should configure Hiera data for what the new system(s) are to do.
 
