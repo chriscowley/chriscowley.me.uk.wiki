@@ -39,11 +39,6 @@ This will do all the configuration for all your nodes. Next up, to configure you
 ```
 ---
 classes:
-- graphite
-- elasticsearch
-- yumrepos::elasticsearch
-elasticsearch::java_install: true
-elasticsearch::status: running
 sensu::server: true
 sensu::api: true
 ```
